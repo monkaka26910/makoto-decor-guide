@@ -1,0 +1,134 @@
+{
+  "version": "2.0",
+  "hubBaseUrl": "https://monkaka26910.github.io/makoto-decor-guide",
+  "lastPublishDateVn": "2026-12-09",
+  "lastUpdatedAt": "2026-12-08T17:02:56.959Z",
+  "items": [
+    {
+      "id": "SEO-01",
+      "slug": "huong-dan-do-cua-chon-kich-thuoc-rem-noren-nha-hang-nhat",
+      "title": "Cách Đo Cửa & Chọn Kích Thước Rèm Noren Chuẩn Cho Quán Nhật",
+      "category": "HƯỚNG DẪN B2B",
+      "cluster": "/rem-noren/",
+      "summary": "Hướng dẫn chi tiết cách đo khung cửa, chọn số tà (2, 3, 4 tà) và độ dài rèm Noren chuẩn cho quán Sushi, Ramen, Izakaya giúp mặt tiền đẹp và khách đi lại thuận tiện.",
+      "targetKeywords": [
+        "rèm noren",
+        "rèm cửa nhật bản",
+        "in rèm noren theo yêu cầu",
+        "rèm quán sushi"
+      ],
+      "vnDate": "09/12/2026",
+      "publishedDateVn": "2026-12-09",
+      "publishedAt": "2026-12-08T17:02:56.959Z",
+      "githubPagesUrl": "https://monkaka26910.github.io/makoto-decor-guide/posts/huong-dan-do-cua-chon-kich-thuoc-rem-noren-nha-hang-nhat/",
+      "telegraphUrl": "https://telegra.ph/Tóm-Tắt-B2B-Cách-Đo-Cửa--Chọn-Kích-Thước-Rèm-Noren-Chuẩn-Cho-Quán-Nhật-12-08",
+      "gistUrl": "https://gist.github.com/monkaka26910/bf116eefe795ee9e042cc99d836e4397",
+      "optionalChannels": {
+        "devto": {
+          "status": "not_configured",
+          "envVars": [
+            "DEVTO_API_KEY"
+          ]
+        },
+        "hashnode": {
+          "status": "not_configured",
+          "envVars": [
+            "HASHNODE_TOKEN",
+            "HASHNODE_PUB_ID"
+          ]
+        },
+        "wordpress": {
+          "status": "not_configured",
+          "envVars": [
+            "WP_SITE_URL",
+            "WP_USERNAME",
+            "WP_APP_PASSWORD"
+          ]
+        },
+        "facebook": {
+          "status": "not_configured",
+          "envVars": [
+            "FB_PAGE_ID",
+            "FB_PAGE_ACCESS_TOKEN"
+          ]
+        },
+        "pinterest": {
+          "status": "not_configured",
+          "envVars": [
+            "PINTEREST_ACCESS_TOKEN",
+            "PINTEREST_BOARD_ID"
+          ]
+        },
+        "webhook": {
+          "status": "not_configured",
+          "envVars": [
+            "DISTRIBUTION_WEBHOOK_URL"
+          ]
+        }
+      }
+    },
+    {
+      "id": "SEO-02",
+      "slug": "cach-chon-va-treo-co-ca-chep-koi-nobori-70-140-250cm",
+      "title": "Cách Chọn & Treo Cờ Cá Chép Koi Nobori 70 / 140 / 250cm",
+      "category": "HƯỚNG DẪN B2B",
+      "cluster": "/koi-nobori/",
+      "summary": "So sánh chi tiết 3 kích thước cờ cá chép Koi Nobori 70cm, 140cm và 250cm kèm gợi ý cách phối màu & treo trần, treo mặt tiền cho quán ăn và lễ hội Nhật Bản.",
+      "targetKeywords": [
+        "koi nobori",
+        "cờ cá chép nhật bản",
+        "cách treo cờ cá chép nhật",
+        "cờ gió cá chép"
+      ],
+      "vnDate": "09/12/2026",
+      "publishedDateVn": "2026-12-09",
+      "publishedAt": "2026-12-08T17:02:56.959Z",
+      "githubPagesUrl": "https://monkaka26910.github.io/makoto-decor-guide/posts/cach-chon-va-treo-co-ca-chep-koi-nobori-70-140-250cm/",
+      "telegraphUrl": "https://telegra.ph/Tóm-Tắt-B2B-Cách-Chọn--Treo-Cờ-Cá-Chép-Koi-Nobori-70--140--250cm-12-08",
+      "gistUrl": "https://gist.github.com/monkaka26910/643e52a338045328aeca7999bf9d973d",
+      "optionalChannels": {
+        "devto": {
+          "status": "not_configured",
+          "envVars": [
+            "DEVTO_API_KEY"
+          ]
+        },
+        "hashnode": {
+          "status": "not_configured",
+          "envVars": [
+            "HASHNODE_TOKEN",
+            "HASHNODE_PUB_ID"
+          ]
+        },
+        "wordpress": {
+          "status": "not_configured",
+          "envVars": [
+            "WP_SITE_URL",
+            "WP_USERNAME",
+            "WP_APP_PASSWORD"
+          ]
+        },
+        "facebook": {
+          "status": "not_configured",
+          "envVars": [
+            "FB_PAGE_ID",
+            "FB_PAGE_ACCESS_TOKEN"
+          ]
+        },
+        "pinterest": {
+          "status": "not_configured",
+          "envVars": [
+            "PINTEREST_ACCESS_TOKEN",
+            "PINTEREST_BOARD_ID"
+          ]
+        },
+        "webhook": {
+          "status": "not_configured",
+          "envVars": [
+            "DISTRIBUTION_WEBHOOK_URL"
+          ]
+        }
+      }
+    }
+  ]
+}

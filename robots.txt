@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://monkaka26910.github.io/makoto-decor-guide/sitemap.xml

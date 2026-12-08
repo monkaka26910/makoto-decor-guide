@@ -1,0 +1,41 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "Cẩm Nang Decor Quán Nhật — Makoto Decor",
+  "home_page_url": "https://monkaka26910.github.io/makoto-decor-guide/",
+  "feed_url": "https://monkaka26910.github.io/makoto-decor-guide/feed.json",
+  "language": "vi-VN",
+  "authors": [
+    {
+      "name": "Makoto Decor",
+      "url": "https://www.makotodecor.shop"
+    }
+  ],
+  "items": [
+    {
+      "id": "https://monkaka26910.github.io/makoto-decor-guide/posts/cach-chon-va-treo-co-ca-chep-koi-nobori-70-140-250cm/",
+      "url": "https://monkaka26910.github.io/makoto-decor-guide/posts/cach-chon-va-treo-co-ca-chep-koi-nobori-70-140-250cm/",
+      "title": "Cách Chọn & Treo Cờ Cá Chép Koi Nobori 70 / 140 / 250cm",
+      "summary": "So sánh chi tiết 3 kích thước cờ cá chép Koi Nobori 70cm, 140cm và 250cm kèm gợi ý cách phối màu & treo trần, treo mặt tiền cho quán ăn và lễ hội Nhật Bản.",
+      "date_published": "2026-12-08T17:02:56.959Z",
+      "tags": [
+        "koi nobori",
+        "cờ cá chép nhật bản",
+        "cách treo cờ cá chép nhật",
+        "cờ gió cá chép"
+      ]
+    },
+    {
+      "id": "https://monkaka26910.github.io/makoto-decor-guide/posts/huong-dan-do-cua-chon-kich-thuoc-rem-noren-nha-hang-nhat/",
+      "url": "https://monkaka26910.github.io/makoto-decor-guide/posts/huong-dan-do-cua-chon-kich-thuoc-rem-noren-nha-hang-nhat/",
+      "title": "Cách Đo Cửa & Chọn Kích Thước Rèm Noren Chuẩn Cho Quán Nhật",
+      "summary": "Hướng dẫn chi tiết cách đo khung cửa, chọn số tà (2, 3, 4 tà) và độ dài rèm Noren chuẩn cho quán Sushi, Ramen, Izakaya giúp mặt tiền đẹp và khách đi lại thuận tiện.",
+      "date_published": "2026-12-08T17:02:56.959Z",
+      "tags": [
+        "rèm noren",
+        "rèm cửa nhật bản",
+        "in rèm noren theo yêu cầu",
+        "rèm quán sushi"
+      ]
+    }
+  ]
+}
